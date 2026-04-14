@@ -3,11 +3,9 @@ __pycache__/
 *.tar.gz
 *.csv
 
-climate-data/
+climate-data/*
+!climate-data/README.md
 checkpoints/
-scripts/
-
-RemoteSensingCO2Estimation/models/
 RemoteSensingCO2Estimation/checkpoints/
 
 Physics-Guided_Multitask_Learning_for_Estimating_Power_Generation_and_CO2_Emissions_From_Satellite_Imagery.pdf
