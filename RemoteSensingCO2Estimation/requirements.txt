@@ -1,0 +1,12 @@
+# If you need a CUDA-specific PyTorch build, install torch/torchvision first
+# from the official PyTorch instructions, then run this file.
+numpy
+pandas
+torch
+torchvision
+tqdm
+scikit-learn
+opencv-python
+shapely
+rasterio
+matplotlib
